@@ -1,0 +1,25 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/Users/anita/Desktop/01-AI和编程项目/国家数据比赛-数据集合成平台/材料提交/med-dataset-4.0/logs/.8ac40529e8a968e823e5d963555f905a856bf087-audit.json",
+    "files": [
+        {
+            "date": 1757647156955,
+            "name": "/Users/anita/Desktop/01-AI和编程项目/国家数据比赛-数据集合成平台/材料提交/med-dataset-4.0/logs/mcp-puppeteer-2025-09-12.log",
+            "hash": "76de58d243be29b53b8fe0fe2ee275ee956c42a6f5b1a3b5234f2525512955da"
+        },
+        {
+            "date": 1758198989578,
+            "name": "/Users/anita/Desktop/01-AI和编程项目/国家数据比赛-数据集合成平台/材料提交/med-dataset-4.0/logs/mcp-puppeteer-2025-09-18.log",
+            "hash": "b6a234e6fd27621cd2e0263566c8585c9b90d931a88aa371b51cae4da4ba1f2b"
+        },
+        {
+            "date": 1758320613246,
+            "name": "/Users/anita/Desktop/01-AI和编程项目/国家数据比赛-数据集合成平台/材料提交/med-dataset-4.0/logs/mcp-puppeteer-2025-09-20.log",
+            "hash": "41a9b330a8a86cca5d5d08e29b844991e08cd33f122ce5d54ee6bdc705a4906a"
+        }
+    ],
+    "hashType": "sha256"
+}
