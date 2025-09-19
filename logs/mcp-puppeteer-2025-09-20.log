@@ -4,3 +4,6 @@
 {"level":"info","message":"MCP server started successfully","service":"mcp-puppeteer","timestamp":"2025-09-20 07:23:34.800"}
 {"level":"info","message":"Starting MCP server","service":"mcp-puppeteer","timestamp":"2025-09-20 07:23:53.734"}
 {"level":"info","message":"MCP server started successfully","service":"mcp-puppeteer","timestamp":"2025-09-20 07:23:53.735"}
+{"arguments":{"targetUrl":"https://github.com"},"level":"debug","message":"Tool call received","service":"mcp-puppeteer","timestamp":"2025-09-20 07:40:00.235","tool":"puppeteer_connect_active_tab"}
+{"0":"n","1":"p","2":"x","level":"info","message":"Launching browser with config:","service":"mcp-puppeteer","timestamp":"2025-09-20 07:40:00.237"}
+{"level":"info","message":"Browser launched successfully","service":"mcp-puppeteer","timestamp":"2025-09-20 07:40:06.785"}
