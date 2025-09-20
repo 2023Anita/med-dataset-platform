@@ -11,16 +11,16 @@ assignees: ''
 **问题描述**
 清晰、简洁地描述该问题的具体情况。
 
-**桌面设备（请完善以下信息）**
+**运行环境（请完善以下信息）**
 
-- 操作系统：[例如：、Window、MAC]
-- 浏览器：[例如：谷歌浏览器（Chrome），苹果浏览器（Safari）]
-- Easy Dataset 版本：[例如：1.2.2]
+- 操作系统：例如 Windows/macOS/Linux（版本号）
+- 浏览器：例如 Chrome/Safari/Edge（版本号）
+- MED-Dataset Platform 版本：例如 1.3.7 或 Git 提交 SHA
 
 **使用模型**
 
-- 模型提供商：例如火山引擎
-- 模型名称：例如 DeepSeek R1
+- 模型提供商：例如 OpenAI / Ollama / 智谱AI
+- 模型名称：例如 gpt-4o / llama3 / glm-4
 
 **复现步骤**
 重现该问题的操作步骤：

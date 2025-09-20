@@ -2,12 +2,13 @@
 
 ![](./public//imgs/bg2.png)
 
-<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/ConardLi/med-dataset">
-<img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/ConardLi/med-dataset/total">
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/ConardLi/med-dataset">
-<img src="https://img.shields.io/badge/license-AGPL--3.0-green.svg" alt="AGPL 3.0 License"/>
-<img alt="GitHub contributors" src="https://img.shields.io/github/contributors/ConardLi/med-dataset">
-<img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ConardLi/med-dataset">
+<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/2023Anita/med-dataset-platform?style=for-the-badge&color=yellow">
+<img alt="GitHub forks" src="https://img.shields.io/github/forks/2023Anita/med-dataset-platform?style=for-the-badge&color=blue">
+<img alt="GitHub Downloads" src="https://img.shields.io/github/downloads/2023Anita/med-dataset-platform/total?style=for-the-badge&color=green">
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/2023Anita/med-dataset-platform?style=for-the-badge&color=orange">
+<img src="https://img.shields.io/badge/license-AGPL--3.0-brightgreen.svg?style=for-the-badge" alt="AGPL 3.0 License"/>
+<img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/2023Anita/med-dataset-platform?style=for-the-badge&color=purple">
+<a href="https://github.com/2023Anita/med-dataset-platform/actions/workflows/ci.yml"><img alt="Build Status" src="https://github.com/2023Anita/med-dataset-platform/actions/workflows/ci.yml/badge.svg"></a>
 
 **专业的医疗数据集生成与管理平台**
 
@@ -26,6 +27,41 @@ MED-Dataset 是一个专为医疗数据集生成而设计的智能平台。它�
 通过 MED-Dataset，您可以将医疗文档转化为结构化的数据集，支持医疗AI研究和临床决策支持系统的开发。
 
 ![](./public/imgs/cn-arc.png)
+
+## 项目意义与社会价值
+
+- 促进医疗AI普惠：降低高质量训练数据的获取门槛，让更多中小团队快速落地医疗AI应用。
+- 提升临床研究效率：标准化从文档到数据集的流程，缩短研究准备周期。
+- 强化数据安全与合规：本地化运行与开源透明，便于院内与企业按需合规部署。
+- 赋能产业生态：沉淀可复用的提示词、模板与导出格式，促进模型与应用间互操作。
+
+## 为什么值得 Star
+
+- 功能在快速进化：持续增加数据导出格式、模型提供商与桌面端能力。
+- 贴近真实场景：围绕临床指南、病历、影像报告等典型内容做优化。
+- 开源共建路线清晰：明确的路线图与任务清单，欢迎参与贡献与使用反馈。
+- 可即用也可二开：既能一键运行，也便于集成到你的私有平台。
+
+## 典型应用场景
+
+- 医疗知识问答与助手训练（指南/规范/教材/科普资料）
+- 专科知识库构建与考试题库生成
+- 结构化病历摘要和随访问答生成
+- 行业内训数据合成与标注效率提升
+
+## 与同类方案对比（简版）
+
+- 面向医疗优化的文本分割/标签体系，语义连续性更好
+- 多导出协议（Alpaca/ShareGPT/JSON/JSONL），训练落地更顺滑
+- 桌面端一键打包，弱网/内网环境更友好
+- LLM 接入解耦，OpenAI/Ollama/智谱AI 等任选
+
+## 路线图（Roadmap）
+
+- 插件化导入器：支持更多电子病历/影像报告格式
+- 自动蒸馏与对齐：引入评测指标与自动优化循环
+- 多人协同与审核流：角色权限、审校流与追踪
+- 质量度量看板：覆盖率、难度与偏倚分析
 
 ## 功能特点
 

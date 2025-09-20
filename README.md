@@ -8,6 +8,7 @@
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/2023Anita/med-dataset-platform?style=for-the-badge&color=orange">
 <img src="https://img.shields.io/badge/license-AGPL--3.0-brightgreen.svg?style=for-the-badge" alt="AGPL 3.0 License"/>
 <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/2023Anita/med-dataset-platform?style=for-the-badge&color=purple">
+<a href="https://github.com/2023Anita/med-dataset-platform/actions/workflows/ci.yml"><img alt="Build Status" src="https://github.com/2023Anita/med-dataset-platform/actions/workflows/ci.yml/badge.svg"></a>
 
 # 🏥 MED-Dataset Platform
 
@@ -22,6 +23,8 @@
 [✨ 特性](#features) • [🚀 快速开始](#local-run) • [📖 使用指南](#how-to-use) • [🤝 贡献](#contributing) • [📄 许可证](#license)
 
 **💝 喜欢这个项目？给个Star⭐支持一下吧！**
+<br/>
+<a href="https://github.com/sponsors/2023Anita">Become a Sponsor</a> · <a href="https://github.com/2023Anita/med-dataset-platform/discussions">Join Discussions</a>
 
 </div>
 
@@ -334,7 +337,7 @@ This project is licensed under the AGPL 3.0 License - see the [LICENSE](LICENSE)
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ConardLi/med-dataset&type=Date)](https://www.star-history.com/#ConardLi/med-dataset&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=2023Anita/med-dataset-platform&type=Date)](https://www.star-history.com/#2023Anita/med-dataset-platform&Date)
 
 <div align="center">
   <sub>Built with ❤️ by <a href="https://github.com/ConardLi">ConardLi</a> • Follow me: <a href="./public/imgs/weichat.jpg">WeChat Official Account</a>｜<a href="https://space.bilibili.com/474921808">Bilibili</a>｜<a href="https://juejin.cn/user/3949101466785709">Juejin</a>｜<a href="https://www.zhihu.com/people/wen-ti-chao-ji-duo-de-xiao-qi">Zhihu</a>｜<a href="https://www.youtube.com/@garden-conard">Youtube</a></sub>
